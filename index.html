@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Makai Maetani — Junior Software Developer</title>
+<meta name="description" content="Makai Maetani is a junior software developer (B.S. Web Development and Design) with 2+ years at Thermal Radar building camera software in JavaScript, TypeScript and Java, plus full-stack, Rust and Python projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Makai Maetani","jobTitle":"Junior Software Developer","alumniOf":"Brigham Young University–Idaho","address":{"@type":"PostalAddress","addressLocality":"Orem","addressRegion":"UT","addressCountry":"US"},"sameAs":["https://github.com/Makai-Maetani"],"knowsAbout":["JavaScript","TypeScript","Java","Python","Rust","React","Node.js","PostgreSQL","SQL","AWS"]}
+</script>
+<style>
+:root{--bg:#f2f4f7;--surface:#fff;--ink:#101828;--muted:#475467;--line:#d0d5dd;--link:#3730a3;--chip:#e4e7ec}
+@media (prefers-color-scheme:dark){:root{--bg:#0c111d;--surface:#131a2a;--ink:#f2f4f7;--muted:#98a2b3;--line:#263042;--link:#a5b4fc;--chip:#1e2840}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--link);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 1.5rem}
+header.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;height:3.5rem}
+.brand{font-weight:800;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
+nav a{margin-left:1.4rem;color:var(--muted);text-decoration:none;font-size:.95rem;font-weight:500}
+nav a:hover{color:var(--ink)}
+@media(max-width:640px){nav a:nth-child(n+4){display:none}nav a{margin-left:1rem}}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:3rem;align-items:center;padding:4.5rem 0 3.5rem}
+@media(max-width:820px){.hero{grid-template-columns:1fr;padding-top:2.5rem}}
+h1{font-size:clamp(2.6rem,6vw,4.4rem);line-height:1.02;letter-spacing:-.035em;margin:0 0 1.1rem;font-weight:800}
+.lede{font-size:1.25rem;line-height:1.5;color:var(--muted);max-width:34rem;margin:0 0 1.6rem}
+.lede strong{color:var(--ink);font-weight:700}
+.btns{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:2rem}
+.btn{display:inline-block;padding:.65rem 1.15rem;border-radius:8px;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:700;font-size:.97rem}
+.btn.primary{background:var(--ink);color:var(--bg)}
+.btn:hover{background:var(--chip)}
+.btn.primary:hover{background:var(--ink);opacity:.85}
+.facts{display:flex;flex-wrap:wrap;gap:.5rem 2rem;margin:0;padding:0;list-style:none;color:var(--muted);font-size:.97rem}
+.facts b{color:var(--ink)}
+.heat{position:relative;aspect-ratio:4/5;border-radius:22px;overflow:hidden;background:radial-gradient(ellipse 34% 30% at 50% 58%,#ffe4f1 0,#f9a8d4 28%,#ec4899 55%,transparent 100%),radial-gradient(ellipse 52% 50% at 50% 60%,#c026d3 0,#7e22ce 55%,transparent 100%),radial-gradient(ellipse 90% 80% at 50% 62%,#581c87 0,#3b0764 55%,#1a0b2e 100%);background-size:120% 120%;animation:drift 14s ease-in-out infinite alternate}
+@keyframes drift{from{background-position:46% 52%}to{background-position:56% 46%}}
+@media(prefers-reduced-motion:reduce){.heat{animation:none}}
+.heat .box{position:absolute;left:24%;top:24%;width:52%;height:62%;--c:#7dffb3;background:
+linear-gradient(var(--c),var(--c)) 0 0/22px 3px,linear-gradient(var(--c),var(--c)) 0 0/3px 22px,
+linear-gradient(var(--c),var(--c)) 100% 0/22px 3px,linear-gradient(var(--c),var(--c)) 100% 0/3px 22px,
+linear-gradient(var(--c),var(--c)) 0 100%/22px 3px,linear-gradient(var(--c),var(--c)) 0 100%/3px 22px,
+linear-gradient(var(--c),var(--c)) 100% 100%/22px 3px,linear-gradient(var(--c),var(--c)) 100% 100%/3px 22px;background-repeat:no-repeat}
+.heat .tag{position:absolute;left:24%;top:calc(24% - 1.6rem);background:#7dffb3;color:#052e1a;font-size:.8rem;font-weight:700;padding:.1rem .5rem;border-radius:3px}
+.heat figcaption{position:absolute;left:1rem;bottom:.8rem;right:1rem;color:#e9e6ff;font-size:.82rem}
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(1.7rem,3.4vw,2.3rem);letter-spacing:-.025em;line-height:1.1;margin:0 0 .6rem}
+.sub{color:var(--muted);max-width:42rem;margin:0 0 2.2rem}
+.role{display:grid;grid-template-columns:13rem 1fr;gap:2rem}
+@media(max-width:760px){.role{grid-template-columns:1fr;gap:.6rem}}
+.role h3{margin:0;font-size:1.25rem}
+.meta{color:var(--muted);font-size:.95rem;margin:.2rem 0 0}
+.wins{margin:0;padding:0;list-style:none}
+.wins li{padding:1rem 0;border-bottom:1px solid var(--line)}
+.wins li:first-child{padding-top:0}
+.wins b{display:block;font-size:1.08rem;margin-bottom:.15rem}
+.wins span{color:var(--muted)}
+.shots{display:flex;flex-wrap:wrap;gap:.8rem;align-items:flex-start;margin-top:.9rem}
+.shots:empty{display:none}
+figure.shot{margin:0;max-width:100%}
+figure.shot img{height:300px;width:auto;max-width:100%;object-fit:contain;cursor:zoom-in;display:block;border-radius:10px;border:1px solid var(--line);background:var(--surface)}
+figure.shot figcaption{font-size:.85rem;color:var(--muted);margin-top:.35rem}
+.proj{display:grid;grid-template-columns:13rem 1fr;gap:2rem;padding:2rem 0;border-top:1px solid var(--line)}
+.proj:first-of-type{border-top:0;padding-top:0}
+@media(max-width:760px){.proj{grid-template-columns:1fr;gap:.6rem}}
+.proj h3{margin:0;font-size:1.35rem;letter-spacing:-.015em}
+.proj .kind{color:var(--muted);font-size:.93rem;margin:.25rem 0 .8rem}
+.proj p{margin:0 0 .7rem}
+.proj ul{margin:.2rem 0 .9rem;padding-left:1.15rem;color:var(--muted)}
+.proj li{margin-bottom:.3rem}
+.proj li b{color:var(--ink);font-weight:600}
+.links a{margin-right:1.1rem;font-weight:700;font-size:.97rem}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:.2rem 0 .9rem;padding:0;list-style:none}
+.chips li{background:var(--chip);border-radius:6px;padding:.12rem .6rem;font-size:.85rem;font-weight:500}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.6rem 2rem}
+.skills h3{font-size:1rem;margin:0 0 .5rem}
+.skills .chips{margin:0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+.two h3{margin:0 0 .4rem;font-size:1.1rem}
+.two p,.two li{color:var(--muted)}
+.two ul{padding-left:1.1rem;margin:.3rem 0 0}
+.contact{font-size:1.15rem}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+.shots.fit{flex-wrap:nowrap}
+.fit figure.shot{flex:var(--ar,1) 1 0;min-width:0}
+.fit figure.shot img{width:100%;height:auto}
+@media(max-width:600px){.shots.fit{flex-direction:column}.fit figure.shot{flex:none;width:100%}}
+.shots.stack{display:block}
+.stack figure.shot{margin-bottom:.9rem}
+.stack figure.shot img{height:auto;width:auto}
+@media(max-width:600px){figure.shot img{height:auto;width:100%}}
+.heat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 22%;cursor:zoom-in}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(5,8,16,.92);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:3.5rem 1rem 1rem}
+.lb[hidden]{display:none}
+.lb img{max-width:96vw;max-height:calc(100vh - 7.5rem);object-fit:contain;border-radius:8px;cursor:zoom-out}
+.lb-cap{color:#d0d5dd;margin:.7rem 0 0;font-size:.95rem;text-align:center}
+.lb-x{position:absolute;top:.8rem;right:1rem;width:2.7rem;height:2.7rem;border-radius:50%;border:0;background:#fff;color:#101828;font-size:1.9rem;line-height:1;cursor:pointer}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="#top">Makai Maetani</a>
+<nav aria-label="Sections"><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main id="top">
+<div class="wrap">
+<div class="hero">
+<div>
+<h1>Makai Maetani</h1>
+<p class="lede"><strong>Junior software developer</strong> experienced in building software behind AI thermal security cameras, Fullstack developer building multiple professional projects.</p>
+<div class="btns">
+<a class="btn primary" href="#projects">See my projects</a>
+<a class="btn" href="https://github.com/Makai-Maetani">GitHub</a>
+<a class="btn" href="https://www.linkedin.com/in/makai-maetani/">LinkedIn</a>
+</div>
+<ul class="facts">
+<li><b>2+ years</b> professional experience</li>
+<li><b>B.S.</b> Web Development &amp; Design</li>
+<li><b>Orem, Utah</b> · open to remote and relocation</li>
+</ul>
+</div>
+<figure class="heat" aria-label="Photo of Makai Maetani"><img src="images/Makai.png" alt="Photo of Makai Maetani"></figure>
+</div>
+</div>
+
+<div class="wrap"><section id="experience">
+<h2>Experience</h2>
+<p class="sub">Intern, then full-time developer at a company that makes AI-powered thermal security cameras. I worked across the whole stack, and in the field.</p>
+<div class="role">
+<div><h3>Software &amp; Web Developer</h3><p class="meta">Thermal Radar<br>April 2024 – June 2026<br>Internship, then full-time</p></div>
+<div>
+<ul class="wins">
+<li><b>Rebuilt the camera layout tool</b><span>Led a near-complete rewrite of a map-based planner (Google Maps APIs) that calculates detection distance and coverage from camera height and placement and flags blind spots automatically. Added PDF export that turns a customer's layout into promotional material for their own property.</span>
+<div class="shots fit">
+<figure class="shot"><img src="images/thermal-radar/layout-tool-map.png" alt="Camera layout tool showing coverage on a map"><figcaption>Layout tool demo</figcaption></figure>
+<figure class="shot"><img src="images/thermal-radar/layout-tool-pdf.png" alt="PDF export from the layout tool"><figcaption>PDF export for customers</figcaption></figure>
+</div></li>
+<li><b>Designed an automated monitoring system, end to end</b><span>Tracks camera battery, system status and issues online and offline, and emails staff and customers automatically.</span>
+<div class="shots">
+<figure class="shot"><img src="images/thermal-radar/monitoring-alert-email.png" alt="Automated camera status email" loading="lazy"><figcaption>Automated status email</figcaption></figure>
+</div></li>
+<li><b>Built the recording system</b><span>Front-end display of recordings, plus back-end processing, organizing, storage and format conversion (including zipping) for customer downloads.</span>
+<div class="shots">
+<figure class="shot"><img src="images/thermal-radar/recordings-ui.png" alt="Recordings list interface" loading="lazy"><figcaption>Recordings interface</figcaption></figure>
+</div></li>
+<li><b>Trained and tested people-detection AI</b><span>Helped train and validate models that detect people in thermal data. Ran real test sessions with groups of people in difficult conditions, including fire and ghillie suits.</span>
+<div class="shots">
+<figure class="shot"><img src="images/thermal-radar/ai-detection.png" alt="Thermal frame with people detected by the AI model" loading="lazy"><figcaption>AI auto detection</figcaption></figure>
+<figure class="shot"><img src="images/thermal-radar/field-testing.jpg" alt="Field testing of thermal cameras" loading="lazy"><figcaption>Field testing</figcaption></figure>
+</div></li>
+<li><b>Redesigned camera system interfaces</b><span>Contributed to several major front-end redesigns that made the camera system UIs easier to use.</span>
+<div class="shots">
+<figure class="shot"><img src="images/thermal-radar/ui-redesign.png" alt="Redesigned camera system interface" loading="lazy"><figcaption>Interface redesign</figcaption></figure>
+</div></li>
+<li><b>Deployed hardware on site</b><span>Transported, installed and troubleshot camera equipment at customer locations.</span></li>
+</ul>
+</div>
+</div>
+</section></div>
+
+<div class="wrap"><section id="projects">
+<h2>Projects</h2>
+<p class="sub">Things I built to go deeper than my day job: full-stack, desktop, data and game development.</p>
+<article class="proj">
+<div><h3>Support Desk</h3><p class="kind">Full-stack web app · live site</p></div>
+<div>
+<p>A multi-tenant customer support platform in the spirit of Zendesk. Customers open tickets by web app, contact form, website widget, public API or plain email, and agents work them against SLA deadlines. Admins manage the team and see performance analytics.</p>
+<ul>
+<li><b>Automation:</b> SLA deadlines, auto-assignment, automatic escalation of overdue tickets and email-to-ticket, run on a Postgres-backed job queue (pg-boss) instead of Redis.</li>
+<li><b>Security and tenancy:</b> role-based access for admins, agents and customers, with every organization's data isolated and checked on the server. API keys are stored hashed and webhooks are signed.</li>
+<li><b>Analytics:</b> agent performance computed from an append-only audit log and rolled into an efficiency score. Every dashboard number links to the tickets behind it.</li>
+<li><b>Tested and deployed:</b> 19 API tests and 17 UI tests, on Cloudflare Pages, Render and Neon.</li>
+</ul>
+<ul class="chips"><li>React</li><li>Node.js</li><li>Express</li><li>PostgreSQL (Neon)</li><li>Socket.IO</li><li>REST API</li><li>Cloudflare Pages</li></ul>
+<p class="links"><a href="https://github.com/Makai-Maetani/support-desk">Code on GitHub</a><a href="https://support-desk-56f.pages.dev">Live site</a></p>
+<div class="shots stack">
+<figure class="shot"><img src="images/projects/support-desk-dashboard.png" alt="Support Desk analytics dashboard" loading="lazy"><figcaption>Analytics dashboard</figcaption></figure>
+<figure class="shot"><img src="images/projects/support-desk-tickets.png" alt="Support Desk ticket queue" loading="lazy"><figcaption>Ticket queue</figcaption></figure>
+</div>
+</div>
+</article>
+
+<article class="proj">
+<div><h3>Library of Babel</h3><p class="kind">First-person horror game · solo</p></div>
+<div>
+<p>Borges' infinite library as a playable game: every possible 410-page book exists once at a fixed address and is generated on demand with nothing stored. You search an endless tower for one sentence while something hunts you.</p>
+<ul>
+<li><b>Math:</b> a reversible address-to-text mapping (4-round Feistel network on SHA-256) with custom 1.3-million-digit big-number arithmetic, because GDScript has no bigints.</li>
+<li><b>Performance:</b> an endless tower with 5 floors loaded at a time, floating-origin re-centering and instanced shelves.</li>
+<li><b>Verified:</b> about 100 automated checks against an independent Python reference, plus a brute-force proof on a miniature library.</li>
+</ul>
+<ul class="chips"><li>Godot 4</li><li>GDScript</li><li>Blender</li><li>Python</li><li>Shaders</li></ul>
+<p class="links"><a href="https://dazegame.itch.io/library-of-babel">Get it on itch.io</a></p>
+<div class="shots">
+<figure class="shot"><img src="images/projects/LibraryOfBabelShowcase.png" alt="Library of Babel in-game view" loading="lazy"><figcaption>Library of Babel release page</figcaption></figure>
+<figure class="shot"><img src="images/projects/LibraryOfBabelItch.png" alt="Library of Babel store page on itch.io" loading="lazy"><figcaption>Released on itch.io ($2.99)</figcaption></figure>
+</div>
+</div>
+</article>
+
+<article class="proj">
+<div><h3>Cosine Similarity</h3><p class="kind">Steam game recommender</p></div>
+<div>
+<p>Pick games you liked and disliked, get recommendations based on what similar players enjoyed. Item-based collaborative filtering over 41 million public Steam reviews.</p>
+<ul>
+<li><b>Data pipeline:</b> streamed a 2 GB CSV in chunks, filtered to 17.6M reviews and 1.67M users, and built a sparse matrix with cosine similarity and low-overlap shrinkage.</li>
+<li><b>Zero-cost design:</b> similarity is precomputed into small JSON files, so the React site runs with no backend or database.</li>
+<li><b>Honest limits:</b> 2,385 games, reviews through 2022, checked by hand rather than a formal evaluation.</li>
+</ul>
+<ul class="chips"><li>Python</li><li>pandas</li><li>SciPy</li><li>React</li><li>Vite</li><li>Cloudflare</li></ul>
+<p class="links"><a href="https://github.com/Makai-Maetani/CosineSimilarity">Code on GitHub</a><a href="https://cosinesimilarity.kaifrontvalley.workers.dev/">Live site</a></p>
+<div class="shots stack">
+<figure class="shot"><img src="images/projects/also-liked.png" alt="Cosine Similarity game recommendations" loading="lazy"><figcaption>Recommendations</figcaption></figure>
+</div>
+</div>
+</article>
+
+<article class="proj">
+<div><h3>WebCleave</h3><p class="kind">Desktop app · Windows and Linux</p></div>
+<div>
+<p>A tiny offline app that bulk-converts WebP, PNG and JPG. About 8 MB installed, with no uploads, accounts or telemetry.</p>
+<ul>
+<li><b>Engineering:</b> parallel conversion, crash-safe writes, EXIF rotation and detection of the real file type.</li>
+<li><b>Shipping:</b> GitHub Actions builds installers for both systems on each release, verifies SHA-256 checksums and updates the in-app updater.</li>
+<li><b>Tested:</b> 26 automated Rust tests.</li>
+</ul>
+<ul class="chips"><li>Rust</li><li>Tauri 2</li><li>TypeScript</li><li>GitHub Actions</li></ul>
+<p class="links"><a href="https://github.com/Makai-Maetani/WebCleave">Code and downloads</a></p>
+<div class="shots stack">
+<figure class="shot"><img src="images/projects/WebCleaveApp.png" alt="WebCleave app window" loading="lazy"><figcaption>WebCleave App</figcaption></figure>
+</div>
+</div>
+</article>
+
+<article class="proj">
+<div><h3>Kana Lens</h3><p class="kind">Offline game translator</p></div>
+<div>
+<p>Press a hotkey, drag a box over a Japanese game menu, and read the English next to it. OCR and translation run fully on your machine.</p>
+<ul>
+<li><b>Pipeline:</b> PaddleOCR on ONNX Runtime, then a menu glossary plus an int8 OPUS-MT model on CTranslate2.</li>
+<li><b>Debugging:</b> traced a Windows DLL failure and replaced the faulty tokenizer with a pure-Python one verified against the original.</li>
+<li><b>Verified releases:</b> 95 tests, and CI that runs a self-test on each finished build.</li>
+</ul>
+<ul class="chips"><li>Python</li><li>Tkinter</li><li>ONNX Runtime</li><li>CTranslate2</li><li>PyInstaller</li></ul>
+<p class="links"><a href="https://github.com/Makai-Maetani/kana-lens">Code on GitHub</a></p>
+<div class="shots stack">
+<figure class="shot"><img src="images/projects/kana-lens.png" alt="Kana Lens translating a game menu" loading="lazy"><figcaption>Translating a menu</figcaption></figure>
+</div>
+</div>
+</article>
+</section></div>
+
+<div class="wrap"><section id="skills">
+<h2>Skills</h2>
+<p class="sub">Strongest in JavaScript and front-end work, Java back end.</p>
+<div class="skills">
+<div><h3>Languages</h3><ul class="chips"><li>JavaScript</li><li>TypeScript</li><li>Java</li><li>Python</li><li>Rust</li><li>C++</li><li>SQL</li><li>HTML/CSS</li><li>GDScript</li></ul></div>
+<div><h3>Web</h3><ul class="chips"><li>React</li><li>Vite</li><li>Node.js</li><li>Express</li><li>REST APIs</li><li>Socket.IO</li><li>Google Maps APIs</li></ul></div>
+<div><h3>Data and cloud</h3><ul class="chips"><li>PostgreSQL</li><li>AWS</li><li>Cloudflare</li><li>pandas / SciPy</li><li>GitHub Actions</li></ul></div>
+<div><h3>Practices</h3><ul class="chips"><li>Automated testing</li><li>Git / GitLab</li><li>CI/CD</li><li>AI model training and evaluation</li></ul></div>
+<div><h3>Design</h3><ul class="chips"><li>UI/UX</li><li>Adobe Creative Suite</li><li>Inkscape</li><li>GIMP</li><li>Blender</li><li>Godot</li><li>Unity</li></ul></div>
+</div>
+</section></div>
+
+<div class="wrap"><section id="education">
+<h2>Education and community</h2>
+<div class="two" style="margin-top:1.6rem">
+<div>
+<h3>B.S. Web Development and Design</h3>
+<p>Brigham Young University–Idaho. Capstone: redesigned major parts of the International Student Services website, focused on front-end structure, usability and visual design.</p>
+<h3 style="margin-top:1.2rem">Teaching Assistant, Discrete Structures</h3>
+<p>Helped students apply discrete structures to organize, process and store data in C++, and graded assignments.</p>
+</div>
+<div>
+<h3>Beyond code</h3>
+<ul>
+<li>Founded a Utah nonprofit that plants a tree for every donation.</li>
+<li>Volunteer English teacher in Thailand, planning lessons and teaching across a language barrier.</li>
+<li>Regular volunteer with the Food and Care Coalition.</li>
+<li>Co-founder of Lingua, an AI language-learning platform in development.</li>
+</ul>
+</div>
+</div>
+</section></div>
+
+<div class="wrap"><section id="contact">
+<h2>Contact me</h2>
+<p class="sub">I'm looking for a junior software or web developer role, remote or in person, and I'm open to relocating.</p>
+<p class="contact"><a href="mailto:kaifrontvalley@gmail.com">kaifrontvalley@gmail.com</a><br>
+<a href="https://github.com/Makai-Maetani">github.com/Makai-Maetani</a><br>
+<a href="https://www.linkedin.com/in/makai-maetani/">linkedin.com/in/makai-maetani</a></p>
+</section></div>
+</main>
+<footer><div class="wrap">© 2026 Makai Maetani · Orem, Utah</div></footer>
+<script>
+(function(){
+var SEL='figure.shot img,.heat img';
+document.querySelectorAll('.fit img').forEach(function(i){function f(){if(i.naturalHeight)i.closest('figure').style.setProperty('--ar',i.naturalWidth/i.naturalHeight);}if(i.complete)f();else i.addEventListener('load',f);});
+function prune(i){if(i.closest('.heat')){i.remove();return;}var f=i.closest('figure.shot');if(!f)return;var box=f.parentNode;f.remove();if(box&&!box.querySelector('figure'))box.remove();}
+document.addEventListener('error',function(e){if(e.target.tagName==='IMG')prune(e.target);},true);
+document.querySelectorAll('img').forEach(function(i){if(i.complete&&i.naturalWidth===0)prune(i);});
+document.querySelectorAll(SEL).forEach(function(i){i.tabIndex=0;i.setAttribute('role','button');i.setAttribute('aria-label','View larger: '+i.alt);});
+var lb=document.createElement('div');lb.className='lb';lb.hidden=true;lb.setAttribute('role','dialog');lb.setAttribute('aria-modal','true');lb.setAttribute('aria-label','Image viewer');
+lb.innerHTML='<button class="lb-x" aria-label="Close image">&times;</button><img alt=""><p class="lb-cap"></p>';
+document.body.appendChild(lb);
+var im=lb.querySelector('img'),cap=lb.querySelector('.lb-cap'),x=lb.querySelector('.lb-x'),last=null;
+function open(t){last=t;im.src=t.currentSrc||t.src;im.alt=t.alt;var f=t.closest('figure'),c=f&&f.querySelector('figcaption');cap.textContent=c?c.textContent:'';lb.hidden=false;document.body.style.overflow='hidden';x.focus();}
+function close(){lb.hidden=true;im.removeAttribute('src');document.body.style.overflow='';if(last)last.focus();}
+document.addEventListener('click',function(e){var t=e.target;if(t.matches&&t.matches(SEL)){open(t);}else if(!lb.hidden&&(t===lb||t===x||t===im)){close();}});
+document.addEventListener('keydown',function(e){if(!lb.hidden&&e.key==='Escape'){close();}else if((e.key==='Enter'||e.key===' ')&&e.target.matches&&e.target.matches(SEL)){e.preventDefault();open(e.target);}});
+})();
+</script>
+</body>
+</html>
