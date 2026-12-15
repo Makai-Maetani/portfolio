@@ -114,7 +114,7 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem;border-top:1px sol
 <div class="hero">
 <div>
 <h1>Makai Maetani</h1>
-<p class="lede"><strong>Junior software developer</strong> experienced in building software behind AI thermal security cameras, Fullstack developer building multiple professional projects.</p>
+<p class="lede"><strong>Software developer</strong> with 2+ years of professional experience building full-stack applications and software for AI-powered thermal security cameras. Strongest in JavaScript, TypeScript, and front-end development, with experience building backend systems, data tools, and desktop applications.</p>
 <div class="btns">
 <a class="btn primary" href="#projects">See my projects</a>
 <a class="btn" href="https://github.com/Makai-Maetani">GitHub</a>
@@ -188,19 +188,18 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem;border-top:1px sol
 </article>
 
 <article class="proj">
-<div><h3>Library of Babel</h3><p class="kind">First-person horror game · solo</p></div>
+<div><h3>WebCleave</h3><p class="kind">Desktop app · Windows and Linux</p></div>
 <div>
-<p>Borges' infinite library as a playable game: every possible 410-page book exists once at a fixed address and is generated on demand with nothing stored. You search an endless tower for one sentence while something hunts you.</p>
+<p>A tiny offline app that bulk-converts WebP, PNG and JPG. About 8 MB installed, with no uploads, accounts or telemetry.</p>
 <ul>
-<li><b>Math:</b> a reversible address-to-text mapping (4-round Feistel network on SHA-256) with custom 1.3-million-digit big-number arithmetic, because GDScript has no bigints.</li>
-<li><b>Performance:</b> an endless tower with 5 floors loaded at a time, floating-origin re-centering and instanced shelves.</li>
-<li><b>Verified:</b> about 100 automated checks against an independent Python reference, plus a brute-force proof on a miniature library.</li>
+<li><b>Engineering:</b> parallel conversion, crash-safe writes, EXIF rotation and detection of the real file type.</li>
+<li><b>Shipping:</b> GitHub Actions builds installers for both systems on each release, verifies SHA-256 checksums and updates the in-app updater.</li>
+<li><b>Tested:</b> 26 automated Rust tests.</li>
 </ul>
-<ul class="chips"><li>Godot 4</li><li>GDScript</li><li>Blender</li><li>Python</li><li>Shaders</li></ul>
-<p class="links"><a href="https://dazegame.itch.io/library-of-babel">Get it on itch.io</a></p>
-<div class="shots">
-<figure class="shot"><img src="images/projects/LibraryOfBabelShowcase.png" alt="Library of Babel in-game view" loading="lazy"><figcaption>Library of Babel release page</figcaption></figure>
-<figure class="shot"><img src="images/projects/LibraryOfBabelItch.png" alt="Library of Babel store page on itch.io" loading="lazy"><figcaption>Released on itch.io ($2.99)</figcaption></figure>
+<ul class="chips"><li>Rust</li><li>Tauri 2</li><li>TypeScript</li><li>GitHub Actions</li></ul>
+<p class="links"><a href="https://github.com/Makai-Maetani/WebCleave">Code and downloads</a></p>
+<div class="shots stack">
+<figure class="shot"><img src="images/projects/WebCleaveApp.png" alt="WebCleave app window" loading="lazy"><figcaption>WebCleave App</figcaption></figure>
 </div>
 </div>
 </article>
@@ -223,23 +222,6 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem;border-top:1px sol
 </article>
 
 <article class="proj">
-<div><h3>WebCleave</h3><p class="kind">Desktop app · Windows and Linux</p></div>
-<div>
-<p>A tiny offline app that bulk-converts WebP, PNG and JPG. About 8 MB installed, with no uploads, accounts or telemetry.</p>
-<ul>
-<li><b>Engineering:</b> parallel conversion, crash-safe writes, EXIF rotation and detection of the real file type.</li>
-<li><b>Shipping:</b> GitHub Actions builds installers for both systems on each release, verifies SHA-256 checksums and updates the in-app updater.</li>
-<li><b>Tested:</b> 26 automated Rust tests.</li>
-</ul>
-<ul class="chips"><li>Rust</li><li>Tauri 2</li><li>TypeScript</li><li>GitHub Actions</li></ul>
-<p class="links"><a href="https://github.com/Makai-Maetani/WebCleave">Code and downloads</a></p>
-<div class="shots stack">
-<figure class="shot"><img src="images/projects/WebCleaveApp.png" alt="WebCleave app window" loading="lazy"><figcaption>WebCleave App</figcaption></figure>
-</div>
-</div>
-</article>
-
-<article class="proj">
 <div><h3>Kana Lens</h3><p class="kind">Offline game translator</p></div>
 <div>
 <p>Press a hotkey, drag a box over a Japanese game menu, and read the English next to it. OCR and translation run fully on your machine.</p>
@@ -252,6 +234,24 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem;border-top:1px sol
 <p class="links"><a href="https://github.com/Makai-Maetani/kana-lens">Code on GitHub</a></p>
 <div class="shots stack">
 <figure class="shot"><img src="images/projects/kana-lens.png" alt="Kana Lens translating a game menu" loading="lazy"><figcaption>Translating a menu</figcaption></figure>
+</div>
+</div>
+</article>
+
+<article class="proj">
+<div><h3>Library of Babel</h3><p class="kind">First-person horror game · solo</p></div>
+<div>
+<p>Borges' library as a playable game: every possible 410-page book exists once at a fixed address and is generated on demand with nothing stored. You search an finite but vast tower for your own personalized book</p>
+<ul>
+<li><b>Math:</b> a reversible address-to-text mapping (4-round Feistel network on SHA-256) with custom 1.3-million-digit big-number arithmetic, because GDScript has no bigints.</li>
+<li><b>Performance:</b> an endless tower with 5 floors loaded at a time, floating-origin re-centering and instanced shelves.</li>
+<li><b>Verified:</b> about 100 automated checks against an independent Python reference, plus a brute-force proof on a miniature library.</li>
+</ul>
+<ul class="chips"><li>Godot 4</li><li>GDScript</li><li>Blender</li><li>Python</li><li>Shaders</li></ul>
+<p class="links"><a href="https://dazegame.itch.io/library-of-babel">Get it on itch.io</a></p>
+<div class="shots">
+<figure class="shot"><img src="images/projects/LibraryOfBabelShowcase.png" alt="Library of Babel in-game view" loading="lazy"><figcaption>Library of Babel release page</figcaption></figure>
+<figure class="shot"><img src="images/projects/LibraryOfBabelItch.png" alt="Library of Babel store page on itch.io" loading="lazy"><figcaption>Released on itch.io ($2.99)</figcaption></figure>
 </div>
 </div>
 </article>
